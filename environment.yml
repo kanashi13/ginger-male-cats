@@ -1,0 +1,20 @@
+name: cat-orange
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - biopython
+  - pysam
+  - samtools
+  - bcftools
+  - bedtools
+  - requests
+  - wget
+  - curl
+  - pip

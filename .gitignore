@@ -1,0 +1,15 @@
+data/raw/*
+data/processed/*
+.conda/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.fna
+*.gtf
+*.gff
+*.vcf
+*.bam
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep

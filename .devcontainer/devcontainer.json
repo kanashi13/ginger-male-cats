@@ -1,0 +1,10 @@
+{
+  "name": "cat-orange-genetics",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/conda:1": {}
+  },
+  // Adding or changing this file requires rebuilding the Codespace.
+  "postCreateCommand": "conda env create -f environment.yml && conda init bash"
+}
