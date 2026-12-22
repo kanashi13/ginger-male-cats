@@ -10,6 +10,8 @@ This project started after learning that my own pet ginger cat is a male British
 
 Why are orange cats mostly male? The orange locus is X-linked. Male cats have XY sex chromosomes, so one copy of the O allele is enough to produce an orange phenotype. Female cats have XX sex chromosomes and require two copies (O/O) for a uniformly orange coat, while heterozygous O/o females are typically tortoiseshell or calico.
 
+
+
 ## Scientific Hypothesis
 
 - Males are XY: O/Y is orange and o/Y is non-orange.
